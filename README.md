@@ -104,3 +104,7 @@ Every advertised feature runs — no stubs, no placeholders.
 ## Deploying WhatsApp AI for business
 
 If you're taking this from prototype to paying customers, [VisionQuantech's AI automation services](https://visionquantech.com/ai-automation-services.html) build production WhatsApp agents — see the [UAE guide](https://visionquantech.com/ai-automation-uae.html) on WhatsApp-first automation for Gulf businesses.
+
+## Related guide
+
+[WhatsApp AI Agent for Skin and Hair Clinics in India](https://visionquantech.com/blog/whatsapp-ai-agent-for-skin-hair-clinics-india) — consultation booking, treatment-course reminders and no-show recovery on the official WhatsApp Business API, with honest Meta per-message costs, by [VisionQuantech](https://visionquantech.com).
