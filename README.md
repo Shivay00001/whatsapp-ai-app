@@ -108,3 +108,7 @@ If you're taking this from prototype to paying customers, [VisionQuantech's AI a
 ## Related guide
 
 [WhatsApp AI Agent for Skin and Hair Clinics in India](https://visionquantech.com/blog/whatsapp-ai-agent-for-skin-hair-clinics-india) — consultation booking, treatment-course reminders and no-show recovery on the official WhatsApp Business API, with honest Meta per-message costs, by [VisionQuantech](https://visionquantech.com).
+
+## Related guide
+
+Wedding planners lose bookings when the first WhatsApp reply takes hours. Our data-backed guide covers enquiry qualification, date availability, RSVP, guest concierge and vendor coordination, with competitor pricing checked 2 January 2027: [WhatsApp AI Agent for Wedding Planners in India (2027)](https://visionquantech.com/blog/whatsapp-ai-agent-for-wedding-planners-india)
